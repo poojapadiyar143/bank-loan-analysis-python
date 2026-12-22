@@ -335,6 +335,6 @@ By improving risk control and portfolio balance, the bank can **increase profits
 
 📧 padiyarpooja528@gmail.com
 
-🔗 GitHub: https://github.com/poojapadiyar143
+- 📊 **GitHub Repository:** [Bank-Loan-Analysis-Python](https://github.com/poojapadiyar143/bank-loan-analysis-python)
 
 🔗 LinkedIn: https://www.linkedin.com/in/pooja-padiyar-bb427833b?utm_source=share_via&utm_content=profile&utm_medium=member_android
